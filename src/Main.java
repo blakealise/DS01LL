@@ -12,13 +12,14 @@ public class Main {
 
         myList.addLast(0);
         myList.addLast(1);
-        myList.addLast(2);
-        myList.addLast(3);
-        myList.addLast(4);
+       // myList.addLast(2);
+      //  myList.addLast(3);
+      //  myList.addLast(4);
 
-        System.out.println(myList.toArray());
+        System.out.println(myList.remove(0));
 
 
+        //System.out.println(myList.set(0,100));
 
         System.out.println("done");
     }

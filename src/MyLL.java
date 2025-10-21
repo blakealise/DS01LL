@@ -118,32 +118,46 @@ public class MyLL<T> {
             return false;
         }
 
+
         if(current.getNext()==null){
-            if (current.getData() == data){
+            if (current.getData().equals(data)){
                 head = null;
                 tail = null;
+                return true;
             }
+            else return false;
+        }
+        if(current.getData().equals(data)){
+            head = current.getNext();
+            return true;
         }
 
+
+
+
+
         while(current.getNext() != null && current.getNext() != tail){
-            if(head.getData() == data){
+            if(head.getData().equals(data)){
             head = head.getNext();
+            return true;
             }
-            if (current.getNext().getData() == data){
+            if (current.getNext().getData().equals(data)){
 
                Node next = current.getNext();
                Node further = next.getNext();
                current.setNext(further);
+               return true;
             }
 
             else{
                 current = current.getNext();
             }
         }
-        if (current.getNext() == tail && tail.getData() == data){
+        if (current.getNext() == tail && tail.getData().equals(data)){
             System.out.println("asjdfjasdjfsad");
             current.setNext(null);
             tail = current;
+            return true;
         }
         return false;
     } //done CHECKED
